@@ -45,7 +45,9 @@ add_subdirectory(demo_PMIC)
 add_subdirectory(demo_spi_flash)
 add_subdirectory(demo_ethernet_1g)
 add_subdirectory(demo_ethernet_qos)
-if(bootDisk STREQUAL "SD-Ram-Flash")
+if(bootDisk STREQUAL "SD-Ram-Flash") # Support only for SD-Ram-Flash
     add_subdirectory(demo_display_dsi)
     add_subdirectory(demo_display_lvds)
+else() # No support for SD-Ram-Flash
+    add_subdirectory(demo_flexspi)
 endif()
