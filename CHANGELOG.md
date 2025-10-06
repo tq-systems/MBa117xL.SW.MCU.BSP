@@ -41,3 +41,15 @@ First release.
 
 * LVDS-display examples.
 * OCRAM in Linker-script.
+
+## [MBa117xL.SW.MCU.BSP.0004] - 2025-07-10
+
+### Added
+
+* FlexSPI example.
+* XIP Quad SPI Support.
+* Add non official iOS-Support.
+
+### Fixed
+
+* Warning "command-line option '-std=gnu99' is valid for C/ObjC but not for C++".

@@ -120,6 +120,9 @@ After setting fuses, set the dip switch as follows:
 | ---- | ---- | ---- | ---- |
 | OFF  | ON   | ON   | ON   |
 
+You can operate the flash in normal or quad mode. The quad mode offers higher performance.
+To enable it, set the `QUAD_SPI_ENABLE` option to `ON` in your CMake build command, settings file or in your cache file.
+
 ## Debugging
 
 Before debugging, specify the appropriate device configuration in the [launch.json](../templates/launch.json) file.
