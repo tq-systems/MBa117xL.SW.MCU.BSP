@@ -1,5 +1,5 @@
 
-image: "vgitlab01.tq-net.de:5005/tq-embedded/tqmaxx/toolchain-tqmaxx/bare:ubuntu-18.04"
+image: "vgitlab01.tq-net.de:5005/tq-embedded/tqmaxx/mcuxsdk-examples-tq/bare:ubuntu-22.04"
 
 stages:
   - build
