@@ -3,6 +3,7 @@ project(demo_ethernet_qos)
 set(MCUX_SDK_PROJECT_NAME ${BOARD_NAME}_${PROJECT_NAME}.elf)
 
 include(flags)
+include(${CMAKE_CURRENT_SOURCE_DIR}/flags_ethernet.cmake)
 
 add_executable(${MCUX_SDK_PROJECT_NAME} 
     ${BOARD_SRCS}
