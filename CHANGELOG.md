@@ -53,3 +53,17 @@ First release.
 ### Fixed
 
 * Warning "command-line option '-std=gnu99' is valid for C/ObjC but not for C++".
+
+## [MBa117xL.SW.MCU.BSP.0005] - 2025-22-10
+
+### Changed
+
+* Enable Check Sums on Ethernet examples for the LWIP stack.
+* Enable Drivers Quick Access for Ethernet examples for better performance.
+* Disable Pool Size Sanity Checks for Ethernet examples to reduce memory usage.
+
+### Fixed
+
+* Enable Cache drivers for Ethernet examples. This fixes the issue where the Ethernet
+  stack stopped working after a while.
+* SE97BTP temperature sensor driver: fixed temperature calculation for negative values.
