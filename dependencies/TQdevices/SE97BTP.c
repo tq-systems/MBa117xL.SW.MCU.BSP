@@ -103,7 +103,7 @@ static void SE97BTP_convertRaw2Temp(float                   *temperatureValue,
   uint8_t    *data       = (uint8_t *) sensor->data;
   uint16_t    raw;
   raw = (((data[0] << 8) + data[1]) & 0x0FFF) >> 1;
-  if ((raw & 0x0800)) // checks sign of value
+  if ((raw & 0x0400)) // checks sign of value
   {
     raw               = (~raw + 1) & 0x7FF;
     *temperatureValue = -(float) raw * conversion;
