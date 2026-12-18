@@ -1,5 +1,10 @@
 # Readme
 
+**ATTENTION:** development has ceased since the original SDK was declared as legacy.
+See the new project based on officially maintained [MCUXpresso SDK: mcuxsdk](MCUXpresso SDK: mcuxsdk)
+
+This repo will be archived!
+
 This guide contains instructions for configuring the build system, building targets, and executing the demonstration
 applications included in this repository, specifically designed for TQ-developed boards using the i.MX MCU family from NXP.
 
