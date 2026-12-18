@@ -1,5 +1,10 @@
 # Changelog
 
+**ATTENTION:** development has ceased since the original SDK was declared as legacy.
+See the new project based on officially maintained [MCUXpresso SDK: mcuxsdk](MCUXpresso SDK: mcuxsdk)
+
+This repo will be archived!
+
 All notable changes to this project will be documented in this file.
 Releases are named with the following scheme:
 
